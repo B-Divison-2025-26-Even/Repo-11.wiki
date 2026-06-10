@@ -24,3 +24,14 @@
 <img width="769" height="680" alt="PEPPER CONTAINER" src="https://github.com/user-attachments/assets/43bf7c22-f35a-474c-9ce3-7488c4dece1f" />
 <img width="917" height="572" alt="SWEEPER ARM" src="https://github.com/user-attachments/assets/b483481f-0d9b-4a09-b72a-f7848d2b659c" />
 <img width="871" height="647" alt="SIDE SUPPORT STAND FOR GRID" src="https://github.com/user-attachments/assets/64460093-d611-4835-acbf-2ddef41efd65" />
+
+6.3 CIRCUIT DIAGRAM
+<img width="1156" height="1360" alt="image" src="https://github.com/user-attachments/assets/7e9588cd-dd31-4734-894f-83efd4550d18" />
+
+6.4 FLOW CHART
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/1b64c472-24a2-48ad-bd98-0e0e6e3a6f53" />
+
+6.5 BILL OF MATERIALS
+<img width="512" height="721" alt="image" src="https://github.com/user-attachments/assets/539251ec-8f3d-42d8-a903-7485b1992d7c" />
+
+6.6 3D MODEL ASSEMBLY
