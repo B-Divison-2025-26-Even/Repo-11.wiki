@@ -1,47 +1,23 @@
-Information Gathered for the Development of the Spice Sorter
+[Information Collected from Various Sources for the Development of the Spice Sorter]
 
-| Sl. No. | Component Used   | Purpose and Working Principle   |
-|---------|------------------|---------------------------------|
-|    1    | Hopper (Funnel)  | Used to hold the mixed spices   |
-|         |                  | and guide them onto the sorting |
-|         |                  |  grid. The spices move downward |
-|         |                  | naturally due to gravity. 
-      |
-|    2    | Vibrating Motor  | Creates vibrations that help    |
-|         |                  | the spices spread evenly across |
-|         |                  |  the sorting grid and prevent   |
-|         |                  |  them from getting stuck. 
-      |
-|    3    | Sorting Grid     | Acts as the main sorting        |
-|         |                  |  element. Spices smaller than   |
-|         |                  | the hole size pass through the  |
-|         |                  | grid, while larger spices remain|
-|         |                  |   on the surface.               |
-|         |                  |                                 |
-|    4    | Servo Motor      | Provides controlled movement    |
-|         |                  |   to operate the sweeper arm. 
-  |
-|    5    | Sweeper Arm      | Pushes the larger spices        |
-|         |                  |  remaining on the sorting grid  |
-|         |                  |   into a separate collection    |
-|         |                  |   container.    
-          |
-|    6    | ESP32-WROOM-32   |                                 |
-|         | Microcontroller  | Controls the overall operation  |
-|         |                  | of the system, including the    |
-|         |                  |vibrating motor and servo motor. |
-|    7    | L298N Motor      |                                 |
-|         |   Driver Module  | Acts as an interface between the|
-|         |                  |  ESP32 and the vibrating motor, | 
-|         |                  | supplying the required current  |
-|         |                  | for motor operation.            |
-|    8    | Collection       |                                 |
-|         |    Containers    | Used to collect and store the   |
-|         |                  | sorted spices after separation. |
+During the study of existing sorting mechanisms and automated material handling systems, several components and working principles were identified and incorporated into the proposed Spice Sorter design.
+
+The hopper is used as the input section of the system. It stores the mixed spices and guides them onto the sorting platform using gravity. This ensures a continuous and controlled flow of material into the sorting mechanism.
+
+A vibrating motor is employed to generate vibrations on the sorting platform. These vibrations help distribute the spices evenly across the sorting grid and prevent particles from accumulating at a single location. As a result, the sorting process becomes more efficient and consistent.
+
+The core of the system is the sorting grid .The grid contains holes of a predetermined size, allowing smaller spice particles to pass through while retaining larger particles on the surface. This enables size-based separation without the need for complex sensors or image-processing techniques.
+
+An ESP32 serves as the control unit of the system. It coordinates the operation of the vibrating motor and servo motor according to the programmed sequence.
+
+A servo motor is used to provide precise rotational movement. It drives the sweeper arm, which is responsible for transferring the larger spice particles that remain on the sorting grid after the separation process.
+
+The L298N motor acts as an interface between the ESP32 and the vibrating motor. It supplies the necessary current and enables the microcontroller to control motor operation effectively.
+
+Finally, collection containers are placed beneath and beside the sorting grid to collect the separated spices. One container collects the smaller particles that pass through the grid, while the other receives the larger particles pushed by the sweeper arm.
 
 
-
- Working Principle of the Spice Sorter
+[ Working Principle of the Spice Sorter ]
 
 The spice sorter is designed to separate mixed spices based on their size. The system combines a vibrating mechanism with a perforated sorting grid to achieve automatic sorting.
 
@@ -55,7 +31,7 @@ In this way, the spices are automatically separated and collected according to t
 
 
 
- Main Components Used
+ [ Main Components Used ]
 
  Electronic Components
 - ESP32-WROOM-32 Microcontroller
@@ -64,7 +40,7 @@ In this way, the spices are automatically separated and collected according to t
 - Vibrating Motor
 - Power Supply
 
-Mechanical Components
+[ Mechanical Components ] 
 
 - Hopper 
 - Sorting Grid 
@@ -72,9 +48,9 @@ Mechanical Components
 - Collection Containers
 
 
- Sorting Method
+[ Sorting Method ]
 
- [Size-Based Mechanical Sorting]
+ (Size-Based Mechanical Sorting)
 
 The proposed spice sorter uses a simple size-based sorting technique. A perforated grid is used to distinguish between spices of different sizes. Smaller spice particles fall through the perforations, while larger particles remain on top of the grid. The vibrating motor improves the movement of spices and ensures smooth separation, while the servo-operated sweeper arm transfers the larger particles to a separate container.
 
