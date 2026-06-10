@@ -18,38 +18,7 @@
 ---
 
 ## Function Tree
-
-```mermaid
-graph TD
-    A[Smart Spice Dispensing System]
-
-    A --> B[Store Spices]
-    A --> C[Select Spice]
-    A --> D[Dispense Spice]
-    A --> E[Control Quantity]
-    A --> F[Provide User Interface]
-
-    B --> B1[Store Multiple Spices]
-    B --> B2[Maintain Hygiene]
-    B --> B3[Enable Refilling]
-
-    C --> C1[Receive User Selection]
-    C --> C2[Identify Selected Spice]
-
-    D --> D1[Activate Dispensing Mechanism]
-    D --> D2[Control Spice Flow]
-    D --> D3[Prevent Spillage]
-
-    E --> E1[Measure Dispensing Quantity]
-    E --> E2[Regulate Dispensing Time]
-    E --> E3[Ensure Accurate Output]
-
-    F --> F1[Accept User Input]
-    F --> F2[Display System Information]
-    F --> F3[Provide Status Alerts]
-```
-
----
+<img width="1536" height="1024" alt="WhatsApp Image 2026-06-10 at 10 04 20 PM (1)" src="https://github.com/user-attachments/assets/3dcfacc0-5c1c-481f-98c0-ea36a53301ac" />
 
 ## Product Architecture
 
