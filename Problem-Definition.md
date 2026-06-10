@@ -1,4 +1,5 @@
 **PROBLEM DEFINITION**
+
 Design a spice sorting machine that automatically separates spices based on their size to reduce manual effort, improve sorting speed, and increase efficiency in spice processing. The machine should be simple, cost-effective, easy to operate, and capable of handling different types of dry spices. Constraints include sorting based only on size differences, dependence on electrical power, reduced performance with moist or clogged spices, and limited effectiveness for spices of similar sizes. The system should use a perforated grid to allow smaller spices to pass through while a motor-driven sweeper arm moves larger spices into a separate container.
 
 
