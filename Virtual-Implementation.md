@@ -7,3 +7,4 @@
 <img width="853" height="512" alt="HOPPER" src="https://github.com/user-attachments/assets/dbd1a9f6-c2bd-413a-b0ad-819b714fa456" />
 <img width="769" height="680" alt="PEPPER CONTAINER" src="https://github.com/user-attachments/assets/43bf7c22-f35a-474c-9ce3-7488c4dece1f" />
 <img width="917" height="572" alt="SWEEPER ARM" src="https://github.com/user-attachments/assets/b483481f-0d9b-4a09-b72a-f7848d2b659c" />
+<img width="871" height="647" alt="SIDE SUPPORT STAND FOR GRID" src="https://github.com/user-attachments/assets/64460093-d611-4835-acbf-2ddef41efd65" />
