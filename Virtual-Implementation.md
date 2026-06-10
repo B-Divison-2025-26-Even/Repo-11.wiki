@@ -1,4 +1,5 @@
 6.1 2D SKETCH
+
 <img width="845" height="649" alt="BASE SKETCH 1" src="https://github.com/user-attachments/assets/c6291652-83bd-4c81-ac9a-b6fd33d07288" />
 <img width="987" height="692" alt="CASHEW CONTAINER SKETCH" src="https://github.com/user-attachments/assets/f5d0d5c7-ea54-423d-8e71-669edb5f8ec1" />
 <img width="965" height="632" alt="GRID SIDE STAND SKETCH" src="https://github.com/user-attachments/assets/acf70cb3-7d7f-41ee-aa6d-4ce1f1a0ba2f" />
@@ -13,7 +14,10 @@
 <img width="1006" height="730" alt="PEPPER CONTAINER SKETCH" src="https://github.com/user-attachments/assets/a4e1583b-bb82-4f75-9020-360ed755aa11" />
 <img width="1125" height="606" alt="SWEEPER ARM SKETCH" src="https://github.com/user-attachments/assets/ac798681-ed89-4bca-b7ab-73fa1ce1398b" />
 
+
+
 6.2 3D DESIGN
+
 <img width="1224" height="724" alt="BASE" src="https://github.com/user-attachments/assets/ec07e2f6-2a10-4ef4-bb10-e21c781285d4" />
 <img width="1012" height="702" alt="CASHEW CONTAINER" src="https://github.com/user-attachments/assets/d14eb5f8-1290-4145-8967-6fd19f724f17" />
 <img width="773" height="698" alt="GRID SUPPORT FRAME" src="https://github.com/user-attachments/assets/dd61e982-9c5c-46ca-b40b-0cf836efa629" />
@@ -25,13 +29,24 @@
 <img width="917" height="572" alt="SWEEPER ARM" src="https://github.com/user-attachments/assets/b483481f-0d9b-4a09-b72a-f7848d2b659c" />
 <img width="871" height="647" alt="SIDE SUPPORT STAND FOR GRID" src="https://github.com/user-attachments/assets/64460093-d611-4835-acbf-2ddef41efd65" />
 
+
+
 6.3 CIRCUIT DIAGRAM
+
 <img width="1156" height="1360" alt="image" src="https://github.com/user-attachments/assets/7e9588cd-dd31-4734-894f-83efd4550d18" />
 
+
+
 6.4 FLOW CHART
+
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/1b64c472-24a2-48ad-bd98-0e0e6e3a6f53" />
 
+
+
 6.5 BILL OF MATERIALS
+
 <img width="512" height="721" alt="image" src="https://github.com/user-attachments/assets/539251ec-8f3d-42d8-a903-7485b1992d7c" />
+
+
 
 6.6 3D MODEL ASSEMBLY
